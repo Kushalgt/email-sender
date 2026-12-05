@@ -21,7 +21,7 @@ optum,Optum,optum.com,{first}_{last}
 paypay,Paypay,paypay-corp.co.jp,{first}.{last}
 siemens,Siemens,siemens.com,{first}.{last}
 syfe,Syfe,syfe.com,{first}.{last}
-goldman_sachs,Goldman Sachs,,
+goldman_sachs,Goldman Sachs,gs.com,{first}.{last}
 jp_morgan_chase,JPMorganChase,jpmchase.com,{first}.{last}
 master_card,MasterCard,,
 amadeus,amadeus,,
